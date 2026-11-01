@@ -1,0 +1,4 @@
+# Dedicated .venv-neuralprophet; pandas3 removes Series.view used by NP0.9.
+neuralprophet==0.9.0
+pandas==2.2.3
+numpy==1.26.4

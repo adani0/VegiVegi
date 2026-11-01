@@ -1,0 +1,10 @@
+# Additional packages used by repair_crop_reports.py on Windows/Python 3.11.
+# Korean Windows OCR language capability must already be available.
+winrt-Windows.Media.Ocr==4!10.0.28000.2957
+winrt-Windows.Graphics.Imaging==4!10.0.28000.2957
+winrt-Windows.Storage.Streams==4!10.0.28000.2957
+winrt-Windows.Globalization==4!10.0.28000.2957
+winrt-Windows.Foundation==4!10.0.28000.2957
+winrt-Windows.Foundation.Collections==4!10.0.28000.2957
+pypdfium2
+pypdf
