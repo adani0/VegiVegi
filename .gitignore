@@ -1,0 +1,38 @@
+# Local environments and authentication/tool caches
+.venv*/
+.deps/
+tmp/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.github-token*
+credentials*.json
+
+# Source datasets and downloaded research papers stay in the local workspace.
+/data/
+/references/**/*.pdf
+
+# Fitted models, raw forecast responses and per-fit prediction caches
+**/fits/
+**/checkpoints/
+**/experiments/
+**/experiments_v2/
+**/ifs_raw/
+**/neuralprophet_double_purge_pilot/
+*.joblib
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.ubj
+*.zip
+*.tar.gz
+*.log
+
+# Operating-system and editor files
+.DS_Store
+Thumbs.db

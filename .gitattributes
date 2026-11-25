@@ -1,0 +1,2 @@
+# Preserve original bytes: execution manifests include source SHA256 hashes.
+* -text
